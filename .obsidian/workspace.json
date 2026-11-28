@@ -35,16 +35,14 @@
             "id": "4fd221a339598a82",
             "type": "leaf",
             "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,7 +202,9 @@
             "type": "leaf",
             "state": {
               "type": "agent-client-chat-view",
-              "state": {},
+              "state": {
+                "initialAgentId": "claude-code-acp"
+              },
               "icon": "bot-message-square",
               "title": "New session"
             }
@@ -214,7 +214,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 448.35546875
   },
   "left-ribbon": {
     "hiddenItems": {
