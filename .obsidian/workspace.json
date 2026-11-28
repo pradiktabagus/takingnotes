@@ -11,10 +11,14 @@
             "id": "4fd221a339598a82",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "00_Inbox/Readme.md",
+                "mode": "preview",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Readme"
             }
           }
         ]
@@ -92,6 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "00_Inbox/Readme.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -110,12 +115,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Welcome.md",
+                "file": "00_Inbox/Readme.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Welcome"
+              "title": "Outgoing links"
             }
           },
           {
@@ -153,6 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "00_Inbox/Readme.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,7 +190,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -204,18 +210,20 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "391748deca760ffd",
+  "active": "4fd221a339598a82",
   "lastOpenFiles": [
+    "02_Wiki/Knowledge/how-to-win-friends-part1.md",
+    "00_Inbox/Tugas 2026-11.md",
+    "00_Inbox/Readme.md",
+    "00_Inbox/02-technical-design.md",
+    "00_Inbox/03-migration-and-validation.md",
+    "00_Inbox/04-current-state-gaps.md",
+    "00_Inbox/01-architecture-decisions.md",
+    "00_Inbox/(SPIKE) Semantic HTML.md",
+    "00_Inbox/2026-11-28.md",
     "README.md",
     "00_Inbox/Sticky Notes/06e118c669f14b288d70da43d3e719cd.md",
     "00_Inbox/Sticky Notes",
-    "00_Inbox/Readme.md",
-    "00_Inbox/2026-11-28.md",
-    "00_Inbox/04-current-state-gaps.md",
-    "00_Inbox/03-migration-and-validation.md",
-    "00_Inbox/02-technical-design.md",
-    "00_Inbox/01-architecture-decisions.md",
-    "00_Inbox/(SPIKE) Semantic HTML.md",
     "file:/home/juni/.config/caelestia/ai-memory.md",
     "02_Wiki/Health-Fitness/2023-runderful-21k-pakuwon-city.md",
     "02_Wiki/Engineering/refactoring-sebagai-meditasi-infj.md",
@@ -231,8 +239,6 @@
     "02_Wiki/Engineering/skills/debugging-and-error-recovery.md",
     "02_Wiki/Engineering/skills/context-engineering.md",
     "02_Wiki/Engineering/skills/performance-optimization.md",
-    "02_Wiki/Engineering/skills/source-driven-development.md",
-    "02_Wiki/Engineering/skills/security-and-hardening.md",
     "02_Wiki/Engineering/skills",
     "99_System/Assets",
     "02_Wiki/Knowledge",
