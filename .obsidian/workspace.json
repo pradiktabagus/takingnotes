@@ -8,41 +8,16 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e9073f8154d9119f",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.14.4"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.14.4"
-            }
-          },
-          {
-            "id": "999ea2f14795205c",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.0"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.0"
-            }
-          },
-          {
             "id": "4fd221a339598a82",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -101,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "aed8295a0ec83ff1",
@@ -232,6 +206,16 @@
   },
   "active": "391748deca760ffd",
   "lastOpenFiles": [
+    "README.md",
+    "00_Inbox/Sticky Notes/06e118c669f14b288d70da43d3e719cd.md",
+    "00_Inbox/Sticky Notes",
+    "00_Inbox/Readme.md",
+    "00_Inbox/2026-11-28.md",
+    "00_Inbox/04-current-state-gaps.md",
+    "00_Inbox/03-migration-and-validation.md",
+    "00_Inbox/02-technical-design.md",
+    "00_Inbox/01-architecture-decisions.md",
+    "00_Inbox/(SPIKE) Semantic HTML.md",
     "file:/home/juni/.config/caelestia/ai-memory.md",
     "02_Wiki/Health-Fitness/2023-runderful-21k-pakuwon-city.md",
     "02_Wiki/Engineering/refactoring-sebagai-meditasi-infj.md",
@@ -239,7 +223,6 @@
     "02_Wiki/Engineering/analisa-caching-idntimes-detik.md",
     "02_Wiki/Engineering/skills/SKILLS.md",
     "02_Wiki/Engineering/skills/antislop/SKILL.md",
-    "README.md",
     "02_Wiki/Engineering/skills/test-driven-development.md",
     "02_Wiki/Engineering/skills/code-simplification.md",
     "02_Wiki/Engineering/skills/code-review-and-quality.md",
@@ -250,15 +233,7 @@
     "02_Wiki/Engineering/skills/performance-optimization.md",
     "02_Wiki/Engineering/skills/source-driven-development.md",
     "02_Wiki/Engineering/skills/security-and-hardening.md",
-    "02_Wiki/Engineering/skills/interview-me.md",
-    "02_Wiki/Engineering/skills/incremental-implementation.md",
-    "00_Inbox/(SPIKE) Semantic HTML.md",
     "02_Wiki/Engineering/skills",
-    "03_Project/Untitled.md",
-    "00_Inbox/04-current-state-gaps.md",
-    "00_Inbox/03-migration-and-validation.md",
-    "00_Inbox/02-technical-design.md",
-    "00_Inbox/01-architecture-decisions.md",
     "99_System/Assets",
     "02_Wiki/Knowledge",
     "00_Inbox",
@@ -269,7 +244,6 @@
     "Untitled.canvas",
     "Untitled.base",
     "Untitled 2.canvas",
-    "00_System/Memory/conversation_history.json",
-    "02_Wiki/Engineering"
+    "00_System/Memory/conversation_history.json"
   ]
 }
