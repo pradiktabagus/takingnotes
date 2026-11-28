@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Inbox/Readme.md",
+                "file": "02_Wiki/Health-Fitness/202305021714_analisis-komposisi-tubuh-rofi.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Readme"
+              "title": "202305021714_analisis-komposisi-tubuh-rofi"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Inbox/Readme.md",
+                "file": "02_Wiki/Health-Fitness/202305021714_analisis-komposisi-tubuh-rofi.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00_Inbox/Readme.md",
+                "file": "02_Wiki/Health-Fitness/202305021714_analisis-komposisi-tubuh-rofi.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Inbox/Readme.md",
+                "file": "02_Wiki/Health-Fitness/202305021714_analisis-komposisi-tubuh-rofi.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -212,9 +212,10 @@
   },
   "active": "4fd221a339598a82",
   "lastOpenFiles": [
-    "02_Wiki/Knowledge/how-to-win-friends-part1.md",
+    "02_Wiki/Health-Fitness/2023-runderful-21k-pakuwon-city.md",
     "00_Inbox/Tugas 2026-11.md",
     "00_Inbox/Readme.md",
+    "02_Wiki/Knowledge/how-to-win-friends-part1.md",
     "00_Inbox/02-technical-design.md",
     "00_Inbox/03-migration-and-validation.md",
     "00_Inbox/04-current-state-gaps.md",
@@ -225,7 +226,6 @@
     "00_Inbox/Sticky Notes/06e118c669f14b288d70da43d3e719cd.md",
     "00_Inbox/Sticky Notes",
     "file:/home/juni/.config/caelestia/ai-memory.md",
-    "02_Wiki/Health-Fitness/2023-runderful-21k-pakuwon-city.md",
     "02_Wiki/Engineering/refactoring-sebagai-meditasi-infj.md",
     "02_Wiki/Engineering/clean-architecture-dan-feature-sliced-design.md",
     "02_Wiki/Engineering/analisa-caching-idntimes-detik.md",
